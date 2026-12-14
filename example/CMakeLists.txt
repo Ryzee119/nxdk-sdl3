@@ -33,7 +33,7 @@ set(BUILD_SHARED_LIBS OFF CACHE BOOL "" FORCE)
 FetchContent_Declare(
   SDL3_image
   GIT_REPOSITORY https://github.com/libsdl-org/SDL_image.git
-  GIT_TAG "release-3.4.8"
+  GIT_TAG "release-3.4.10"
 )
 FetchContent_MakeAvailable(SDL3_image)
 target_link_libraries(sdl3-test PRIVATE SDL3::SDL3 SDL3_image::SDL3_image)
@@ -70,7 +70,7 @@ endif()
 FetchContent_Declare(
   SDL3_mixer
   GIT_REPOSITORY https://github.com/libsdl-org/SDL_mixer.git
-  GIT_TAG "release-3.2.4"
+  GIT_TAG "release-3.2.6"
 )
 FetchContent_MakeAvailable(SDL3_mixer)
 target_link_libraries(sdl3-test PRIVATE SDL3::SDL3 SDL3_mixer::SDL3_mixer)
